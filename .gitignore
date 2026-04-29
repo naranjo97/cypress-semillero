@@ -1,0 +1,33 @@
+# Dependencias
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archivos de entorno
+.env
+.env.*
+
+# Build / compilados
+dist/
+build/
+
+# Cypress
+cypress/videos/
+cypress/screenshots/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# IDEs / editores
+.vscode/
+.idea/
+
+# Archivos temporales
+*.tmp
+*.temp
